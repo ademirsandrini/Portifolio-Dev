@@ -88,6 +88,10 @@ main {
   margin-inline: auto;
   height: 32px;
 }
+#caret-double-down img {
+  display: block;
+  height: 32px;
+}
 
 @media (max-width: 768px) {
   main {
@@ -95,6 +99,12 @@ main {
     padding-block: 48px 24px;
     background-size: cover;
   }
+
+  main h1 {
+  font-size: 32px;
+  line-height: 120%;
+}
+
 
   main #intro {
     padding-top: 0;
