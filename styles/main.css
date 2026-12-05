@@ -3,16 +3,13 @@ main {
   background-repeat: no-repeat;
   min-height: 750px;
   background-size: contain;
-
   #intro {
     padding-top: 120px;
     max-width: 1040px;
     margin-inline: auto;
-
     #inner-intro-container {
       max-width: 680px;
       margin-inline: auto;
-
       #avatar {
         position: relative;
         margin: 8px;
@@ -20,14 +17,12 @@ main {
         display: flex;
         justify-content: center;
         align-items: center;
-
         #code-icon {
           position: absolute;
           top: 45%;
           left: 52.5%;
           max-width: 32px;
         }
-
         #circle {
           display: flex;
           justify-content: center;
@@ -36,7 +31,6 @@ main {
           height: 96px;
           border-radius: 50%;
           border: 2px solid var(--color-red);
-
           img {
             width: 87.27px;
             border-radius: 50%;
@@ -45,25 +39,21 @@ main {
           }
         }
       }
-
       h1 {
         margin-bottom: 20px;
       }
-
       p {
         font: var(--text-sm);
         color: var(--color-gray-400);
         margin-bottom: 80px;
       }
     }
-
     #tags {
       display: flex;
       flex-wrap: wrap;
       align-content: center;
       justify-content: center;
       gap: 16px;
-
       .tag {
         padding: 8px 16px;
         font: var(--text-md);
@@ -73,7 +63,6 @@ main {
         display: inline-flex;
         align-items: center;
         gap: 8px;
-
         img {
           height: 24px;
         }
@@ -88,6 +77,7 @@ main {
   margin-inline: auto;
   height: 32px;
 }
+
 #caret-double-down img {
   display: block;
   height: 32px;
@@ -99,30 +89,23 @@ main {
     padding-block: 48px 24px;
     background-size: cover;
   }
-
-  main h1 {
-  font-size: 32px;
-  line-height: 120%;
-}
-
-
   main #intro {
     padding-top: 0;
   }
-
   main #intro #inner-intro-container {
     max-width: 100%;
   }
-
   main #intro #inner-intro-container #avatar {
     padding-bottom: 40px;
   }
-
   main #intro #tags {
     gap: 12px;
   }
-
   #caret-double-down {
     margin-top: 48px;
+  }
+  main h1 {
+    font-size: 32px;
+    line-height: 120%;
   }
 }
